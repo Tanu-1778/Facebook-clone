@@ -1,0 +1,78 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: powderblue;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#main{
+    height: 450px;
+    width: 350px;
+    /* border: 2px solid black; */
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: white;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+#main h2{
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+#main #element{
+    /* border: 2px solid grey; */
+    padding: 5px;
+    padding-left: 20px;
+}
+
+#element input{
+    height: 30px;
+    width: 300px;
+    padding-left: 8px;
+    border-radius: 5px;
+    border: 1px solid grey;
+    margin-top: 30px;
+}
+
+#main #checkbox{
+/* 
+   border: 2px solid rebeccapurple; */
+   padding-left: 19px;
+   margin-top: 10px;
+   margin-bottom: 10px;
+   
+}
+
+#main button{
+    height: 30px;
+    width: 300px;
+    padding-left: 0px;
+    border-radius: 5px;
+    padding-right: 20px;
+    margin-right: 20px;
+   
+    border: 1px solid grey;
+    background-color:#0064E0 ;
+    color: white;
+    border: 2px solid #0064E0;
+}
+
+#main a{
+    text-decoration: none;
+    
+}
+
+#main h5,a{
+    text-align: center;
+}
